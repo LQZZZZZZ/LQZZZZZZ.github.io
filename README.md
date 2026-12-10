@@ -9,7 +9,9 @@ Live site: [lqzzzzzz.github.io](https://lqzzzzzz.github.io)
 - `app/page.tsx` — biography, news, publications, research interests, and background
 - `app/SiteSidebar.tsx` — shared portrait, profile, and contact links
 - `app/SiteHeader.tsx` — shared navigation and mobile menu
-- `app/news-data.ts` — homepage news, newest month first; use `YYYY-MM` dates
+- `app/news-data.ts` — all news; use `YYYY-MM` dates. The homepage shows the latest 10 items.
+- `app/news/page.tsx` — full news archive, linked from the News navigation item
+- `app/NewsList.tsx` — shared news rendering for the homepage and archive
 - `app/research-data.ts` — publication records and research figures
 - `app/patent-data.ts` — patent records
 - `app/home.css` — homepage sections, news, education logos, and responsive layout

@@ -112,3 +112,6 @@ export const newsItems: NewsItem[] = [
     },
   },
 ];
+
+// Stable sorting keeps the editorial order of items in the same month.
+export const sortedNewsItems = [...newsItems].sort((a, b) => b.month.localeCompare(a.month));
