@@ -7,10 +7,10 @@ import { useState } from "react";
 const links = [
   { href: "/#about", label: "About Me" },
   { href: "/news/", label: "News" },
-  { href: "/#publications", label: "Publications" },
+  { href: "/publications/", label: "Publications" },
   { href: "/patents/", label: "Patents" },
-  { href: "/#education", label: "Education" },
-  { href: "/#awards", label: "Service & Honors" },
+  { href: "/education/", label: "Education" },
+  { href: "/service/", label: "Service & Honors" },
   { href: "/interesting/", label: "Something Interesting" },
 ];
 

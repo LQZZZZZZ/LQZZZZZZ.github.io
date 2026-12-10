@@ -2,58 +2,9 @@ import { sortedNewsItems } from "./news-data";
 import NewsList from "./NewsList";
 import ResearchTimeline from "./ResearchTimeline";
 import ContactCard from "./ContactCard";
+import EducationExperience from "./EducationExperience";
+import ServiceHonors from "./ServiceHonors";
 import "./home.css";
-
-const experience = [
-  {
-    period: "2015–2019",
-    institution: "East China Jiaotong University",
-    label: "ECJTU",
-    role: "B.Sc. · Information & Computing Science",
-    logo: "/institutions/east-china-jiaotong-university.png",
-    logoClass: "",
-  },
-  {
-    period: "2020–2023",
-    institution: "Sun Yat-sen University",
-    label: "Sun Yat-sen University",
-    role: "M.Sc. · Mathematics",
-    logo: "/institutions/sun-yat-sen-university.png",
-    logoClass: "",
-  },
-  {
-    period: "2023–2024",
-    institution: "ICBC Software Development Center, Guangzhou",
-    label: "ICBC · Guangzhou",
-    role: "Financial Technology Manager",
-    logo: "https://upload.wikimedia.org/wikipedia/commons/3/3f/ICBC_China_logo.svg",
-    logoClass: "experience-logo-icbc",
-  },
-  {
-    period: "2024–Present",
-    institution: "The Chinese University of Hong Kong, Shenzhen",
-    label: "CUHK-Shenzhen",
-    role: "Ph.D. · Computer & Information Engineering",
-    logo: "/institutions/cuhk-shenzhen.png",
-    logoClass: "experience-logo-cuhk",
-  },
-  {
-    period: "Since 2024",
-    institution: "Shenzhen Research Institute of Big Data",
-    label: "SRIBD",
-    role: "Joint Ph.D. Training · SRIBD & SICIAM",
-    logo: "/institutions/sribd.png",
-    logoClass: "experience-logo-sribd",
-  },
-  {
-    period: "Nov. 2026–Present",
-    institution: "Huawei",
-    label: "Huawei",
-    role: "Intern",
-    logo: "/institutions/huawei.svg",
-    logoClass: "experience-logo-huawei",
-  },
-];
 
 export default function Home() {
   return (
@@ -76,7 +27,7 @@ export default function Home() {
               <p>I work on <span className="intro-keyword">intelligent networks and AI-RAN</span>, exploring how machine learning,{' '}
                 <span className="intro-keyword">large language models and agents</span> can advance wireless network intelligence.{' '}
                 My earlier work focused on uncertainty quantification, sensitivity analysis, and surrogate-based optimization.
-                I also review for communications conferences and journals. <a href="#awards">Service details →</a></p>
+                I also review for communications conferences and journals. <a href="/service/">Service details →</a></p>
             </dd>
           </div>
           <div className="intro-row">
@@ -107,49 +58,9 @@ export default function Home() {
         <ResearchTimeline />
       </section>
 
-      <section className="home-section" id="education" aria-labelledby="education-title">
-        <h2 id="education-title">🎓 Education &amp; Experience</h2>
-        <ol className="experience-list">
-          {[...experience].reverse().map((item) => (
-            <li key={item.institution}>
-              <div className={`experience-logo ${item.logoClass}`}><img src={item.logo} alt="" loading="lazy" /></div>
-              <div><h3>{item.institution}</h3><p>{item.role}</p></div>
-              <time>{item.period}</time>
-            </li>
-          ))}
-        </ol>
-      </section>
+      <EducationExperience />
 
-      <section className="home-section" id="awards" aria-labelledby="awards-title">
-        <h2 id="awards-title">🏅 Service &amp; Honors</h2>
-        <div className="service-honors-group">
-          <h3>Academic Service</h3>
-          <dl className="reviewing-details">
-            <div><dt>Conference Reviewer</dt><dd><ul>
-              <li>IEEE WCNC 2024</li>
-              <li>IEEE PIMRC 2025</li>
-              <li>IEEE ICC 2026</li>
-              <li>AAAI 2027 Workshop AI4TS: AI for Time Series Analysis</li>
-            </ul></dd></div>
-            <div><dt>Journal Reviewer</dt><dd><ul>
-              <li>Journal of Nanjing University of Posts and Telecommunications</li>
-              <li>Journal of Electronics &amp; Information Technology</li>
-              <li>IEEE Journal on Selected Areas in Communications (JSAC) — 2026 special issue on agentic AI</li>
-            </ul></dd></div>
-          </dl>
-        </div>
-        <div className="service-honors-group">
-          <h3>Honors &amp; Awards</h3>
-        <ul className="awards-list">
-          <li><strong>Ph.D. Scholarship (Gold Award)</strong>, Shenzhen Research Institute of Big Data</li>
-          <li><strong>First Prize</strong>, 2026 Greater Bay Area Graduate Research Forum <span className="award-year">(Oct. 2026)</span></li>
-          <li><strong>First-Class Graduate Scholarship</strong>, Sun Yat-sen University <span className="award-year">(2021–2023, consecutive academic years)</span></li>
-          <li><strong>Xu Zhongwei Scholarship</strong>, Sun Yat-sen University</li>
-          <li><strong>Third Prize, Graduate Division</strong>, 12th MathorCup University Mathematical Modeling Challenge</li>
-          <li><strong>Second Prize</strong>, 2nd National College Mathematics Ability Challenge</li>
-        </ul>
-        </div>
-      </section>
+      <ServiceHonors />
 
       <ContactCard />
 

@@ -5,13 +5,15 @@ import test from "node:test";
 const root = new URL("../", import.meta.url);
 
 test("homepage presents profile, research focus, news, and background", async () => {
-  const [home, sidebar, data] = await Promise.all([
+  const [home, sidebar, data, education, service] = await Promise.all([
     readFile(new URL("app/page.tsx", root), "utf8"),
     readFile(new URL("app/SiteSidebar.tsx", root), "utf8"),
     readFile(new URL("app/research-data.ts", root), "utf8"),
+    readFile(new URL("app/EducationExperience.tsx", root), "utf8"),
+    readFile(new URL("app/ServiceHonors.tsx", root), "utf8"),
   ]);
 
-  const page = home + sidebar;
+  const page = home + sidebar + education + service;
   assert.match(page, /Ph\.D\. student in Computer and Information Engineering/);
   assert.match(page, /Joint Ph.D. Training/);
   assert.match(page, /Shenzhen Research Institute of Big Data/);
@@ -35,7 +37,7 @@ test("homepage presents profile, research focus, news, and background", async ()
   assert.doesNotMatch(sidebar, /李启喆/);
   assert.match(sidebar, />qizheli@link\.cuhk\.edu\.cn<\/a>/);
   assert.doesNotMatch(home, /id="skills"|Research &amp; Engineering/);
-  assert.match(home, /id="awards"/);
+  assert.match(service, /id="awards"/);
   assert.match(page, /<NewsList/);
   assert.doesNotMatch(page, /patent-list|everything-teaser/);
   assert.match(data, /Uncertainty Quantification/);
@@ -56,7 +58,9 @@ test("navigation reaches homepage sections and separate pages", async () => {
     readFile(new URL("app/SiteHeader.tsx", root), "utf8"),
   ]);
 
-  assert.match(header, /href: "\/#publications", label: "Publications"/);
+  assert.match(header, /href: "\/publications\/", label: "Publications"/);
+  assert.match(header, /href: "\/education\/", label: "Education"/);
+  assert.match(header, /href: "\/service\/", label: "Service & Honors"/);
   assert.match(header, /href: "\/patents\/", label: "Patents"/);
   assert.match(header, /href: "\/interesting\/", label: "Something Interesting"/);
   assert.doesNotMatch(header, />Timeline</);

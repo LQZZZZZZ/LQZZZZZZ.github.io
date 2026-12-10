@@ -9,6 +9,8 @@ Live site: [lqzzzzzz.github.io](https://lqzzzzzz.github.io)
 - `app/page.tsx` — biography, news, publications, research interests, and background
 - `app/SiteSidebar.tsx` — shared portrait, profile, and contact links
 - `app/SiteHeader.tsx` — shared navigation and mobile menu
+- `app/education/page.tsx`, `app/service/page.tsx` — dedicated education and service pages
+- `app/EducationExperience.tsx`, `app/ServiceHonors.tsx` — content shared with the homepage
 - `app/news-data.ts` — all news; use `YYYY-MM` dates. The homepage shows the latest 10 items.
 - `app/news/page.tsx` — full news archive, linked from the News navigation item
 - `app/NewsList.tsx` — shared news rendering for the homepage and archive
