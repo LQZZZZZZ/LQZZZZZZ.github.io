@@ -10,6 +10,14 @@ export type NewsItem = {
 // Newest month first; dates are month-level because no exact days were supplied.
 export const newsItems: NewsItem[] = [
   {
+    id: "heterogeneous-supervision-aaai-accepted",
+    month: "2026-12",
+    summary: "Our paper",
+    title: "Learning to Detect and Diagnose Anomalies from Heterogeneous Supervision",
+    detail: "has been accepted by AAAI.",
+    link: { label: "Read paper", href: "https://openreview.net/forum?id=07bKv28y2z" },
+  },
+  {
     id: "gba-graduate-research-forum-first-prize",
     month: "2026-10",
     summary: "I received First Prize at the 2026 Greater Bay Area Graduate Research Forum.",
