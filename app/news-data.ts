@@ -10,6 +10,14 @@ export type NewsItem = {
 // Newest month first; dates are month-level because no exact days were supplied.
 export const newsItems: NewsItem[] = [
   {
+    id: "tennis-ai4ts-accepted",
+    month: "2026-12",
+    summary: "Our paper",
+    title: "What Matters for Predicting the Next Tennis Shot? Local Context and Multi-Attribute Modeling",
+    detail: "has been accepted by the AAAI 2027 Workshop AI4TS.",
+    link: { label: "arXiv", href: "https://arxiv.org/abs/2611.35059" },
+  },
+  {
     id: "heterogeneous-supervision-aaai-accepted",
     month: "2026-12",
     summary: "Our paper",
