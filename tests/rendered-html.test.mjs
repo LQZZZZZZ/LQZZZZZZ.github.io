@@ -118,12 +118,12 @@ test("publications are filterable, illustrated, and reverse chronological", asyn
   assert.match(data, /\/research\/qoe-reasoner-overview\.png/);
   assert.equal(
     (data.match(/image: "\/research\//g) ?? []).length,
-    9,
+    10,
     "every research work must include a figure",
   );
   assert.equal(
     (data.match(/imageAlt: "/g) ?? []).length,
-    9,
+    10,
     "every research figure must have alternative text",
   );
 

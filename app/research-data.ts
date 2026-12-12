@@ -1,5 +1,6 @@
 export type ResearchArea =
   | "AI for Networks"
+  | "Sports Analytics"
   | "Uncertainty Quantification";
 
 export type ResearchWork = {
@@ -26,6 +27,21 @@ export const scholarUrl =
   "https://scholar.google.com/citations?user=2XdjuasAAAAJ&hl=en";
 
 export const researchWorks: ResearchWork[] = [
+  {
+    id: "hitinnes",
+    title: "What Matters for Predicting the Next Tennis Shot? Local Context and Multi-Attribute Modeling",
+    authors: "Q. Li, J. Lu",
+    venue: "AAAI 2027 Workshop AI4TS (accepted)",
+    year: 2027,
+    area: "Sports Analytics",
+    tag: "Tennis shot prediction",
+    abstract: "HITinnes predicts the next tennis shot from recent interactions and the current playing state. Interaction-aware history representations and phase-dependent conditional modeling capture dependencies among shot attributes, while partial-label learning and exact marginal inference support incomplete annotations and probabilistic prediction.",
+    scholar: "https://scholar.google.com/scholar?q=What%20Matters%20for%20Predicting%20the%20Next%20Tennis%20Shot%3F%20Local%20Context%20and%20Multi-Attribute%20Modeling",
+    paper: "https://arxiv.org/abs/2611.35059",
+    image: "/research/hitinnes-overview.png",
+    imageAlt: "Tennis shot prediction using recent interaction history, current playing state and playing phase to estimate stroke, direction and depth distributions",
+    imageCaption: "Multi-attribute next-shot prediction from the paper.",
+  },
   {
     id: "6g-network-intelligence",
     title: "Current status, applications, and prospects of 6G wireless network intelligence driven by large models and agents",

@@ -9,6 +9,7 @@ import { researchWorks, type ResearchArea } from "./research-data";
 const filters: Array<"All" | ResearchArea> = [
   "All",
   "AI for Networks",
+  "Sports Analytics",
   "Uncertainty Quantification",
 ];
 
